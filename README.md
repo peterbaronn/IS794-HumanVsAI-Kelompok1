@@ -1,1 +1,0 @@
-# IS794-HumanVsAI-Kelompok1
