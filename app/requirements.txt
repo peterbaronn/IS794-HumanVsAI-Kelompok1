@@ -1,0 +1,12 @@
+# GANTI file ini dengan requirements.txt hasil sel ekspor (versinya sama dengan Colab).
+# scikit-learn WAJIB sama dengan versi saat model dilatih.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers
+scikit-learn
+numpy
+librosa
+soundfile
+joblib
+imageio-ffmpeg
+streamlit

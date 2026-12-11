@@ -1,0 +1,15 @@
+# Dependencies for notebook/HUMAN_VS_AI_final.ipynb (tested on Google Colab, GPU T4)
+numpy
+pandas
+scipy
+matplotlib
+tqdm
+joblib
+threadpoolctl
+scikit-learn
+librosa
+soundfile
+imageio-ffmpeg
+tensorflow
+torch
+transformers

@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.env
+# dataset and caches are large: share them through Google Drive
+DATASET/
+cache_v3*/
+results_v3*/
+*.wav
